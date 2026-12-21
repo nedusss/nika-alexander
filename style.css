@@ -79,13 +79,13 @@ h3{font-weight:500;font-size:18px;margin:4px 0;line-height:1.4}
 .plan p{font-size:14px;line-height:1.5;max-width:310px;color:#715d50}
 .plan li:nth-of-type(odd) p{margin-left:auto}
 .icon{width:24%;height:75px;margin-inline:8%;color:var(--accent)}
-.dress{background:#f1e9e1}
+.dress,footer{background:#f1e9e1}
 .two{grid-template-columns:48% 42%}
 .two img{aspect-ratio:.77}
 .palette{list-style:none;display:flex;gap:1.55%;margin:36px 0}
 .palette li{flex:1;aspect-ratio:1;border-radius:50%;background:#c9af99 url(assets/palette.webp) no-repeat;background-size:412% 206%;box-shadow:inset 0 0 0 1px #68402412,0 3px 6px #542c1817}
-footer{padding:clamp(70px,8vw,124px) 0 60px}
-footer .keepsake{width:min(86%,760px);margin:auto auto 56px}
+.dress .two{padding-bottom:0}
+footer{padding:clamp(40px,5vw,72px) 0 60px}
 footer .script{font-size:clamp(36px,6.6vw,90px);margin-top:24px}
 footer .scroll{transform:rotate(180deg);margin-top:40px}
 @media(max-aspect-ratio:9/10), (max-width:600px) and (orientation:portrait){
@@ -132,7 +132,6 @@ footer .scroll{transform:rotate(180deg);margin-top:40px}
   .plan li:before{left:59.6%;width:6px;height:6px}
   .plan li:nth-of-type(even):before{left:40.4%}
   .two .keepsake{width:83%}
-  footer .keepsake{margin-bottom:40px}
 }
 
 .ring-photo img,.ring-photo canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 57%}

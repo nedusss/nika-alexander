@@ -1,7 +1,6 @@
 // Pearls live at the edges of the invitation.
 const groups = {
   '.dress .keepsake': [[100,17,15],[102,23,8],[-1,72,10],[0,78,24],[4,83,12]],
-  'footer .keepsake': [[0,22,18],[-2,30,9],[99,68,10],[100,77,24],[97,84,12]],
   '.cover': [[6,13,24],[9,9,12],[4,19,10],[89,91,21],[94,86,13],[85,94,9]],
 };
 for(const [selector,pearls] of Object.entries(groups)){
