@@ -8,9 +8,9 @@ html:has(#welcome[open]:not(.unveiling)) .cover *{animation-play-state:paused!im
 }
 #welcome[open]{display:grid;place-items:center}
 #welcome::backdrop{background:transparent}
-.surround,.surround:before,.scene>div{position:absolute;inset:0;pointer-events:none}
-.surround{background:#bda591;overflow:hidden}
-.surround:before{content:"";inset:-12%;background:var(--art) center/cover;filter:blur(44px);opacity:.69}
+.surround,.scene>div{position:absolute;inset:0;pointer-events:none}
+.surround{background:radial-gradient(ellipse at 30% 0%,#d1bcaa,transparent 58%),linear-gradient(155deg,#b89f8c,#bda592 42%,#aa907c 75%,#c6af9b)}
+.scene,.leaf,.pocket,.wax,.rising,.mat,.surround{will-change:transform,opacity}
 .scene{position:relative;width:min(102vw,76dvh);aspect-ratio:3/4;perspective:190vmax;perspective-origin:49.4% 30.4%}
 .mat,.leaf{background:var(--art) center/100% 100%}
 .mat{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,5.6% 31%,92.4% 30.5%,93.4% 77.5%,6% 78.5%,5.6% 31%,0 0);
@@ -57,3 +57,4 @@ html:has(#welcome[open]:not(.unveiling)) .cover *{animation-play-state:paused!im
 html:has(#welcome[open]:not(.landed)) .cover .photo{visibility:hidden}
 
 .scene .interior{opacity:0}
+
